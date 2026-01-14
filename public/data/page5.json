@@ -1,0 +1,23 @@
+{
+  "id": "1",
+  "name": "联系我们",
+  "name_en": "",
+  "name_font_family": "SourceHanSerifCN",
+  "name_font_weight": "900",
+  "name_color": "#2F0F09",
+  "content": "CONTACT US",
+  "content_font_family": "SourceHanSerifCN",
+  "content_font_weight": "400",
+  "content_color": "#2F0F09",
+  "page_bg": "/uploads/page_bg.png",
+  "image": "/uploads/stories_0.png",
+  "map": "/uploads/map.png",
+  "email": "xielongcheng_job@163.com",
+  "pass": "NQ8ny38JzdT3mtd6",
+  "zipCode": "443620",
+  "address": "深圳市XX区十六围外 巷与晓阳路交叉口",
+  "qrCode": "/uploads/gzhQrcode.png",
+  "mail_content": "<p>尊敬的领导：</p><p> &nbsp; &nbsp; &nbsp; 感谢您对贵公司关注！也感谢您对我们工作的关注与支持！在我们的网站中，如果您发现有内容、文字的错误，或是技术链接等问题，或您对我们的网站和栏目建设有什么样的建议、思考，请您告诉我们，以便我们将网站办得更好。</p><p> &nbsp; &nbsp; &nbsp; 真诚致谢！</p><p> &nbsp; &nbsp; &nbsp; 深圳市大觉者资讯管理有限公司</p>",
+  "name_font_size": "2.1",
+  "content_font_size": "1.5"
+}

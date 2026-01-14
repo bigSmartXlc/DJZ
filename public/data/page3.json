@@ -1,0 +1,84 @@
+{
+  "id": 1,
+  "name": "故事集",
+  "name_en": "",
+  "name_font_family": "SourceHanSerifCN",
+  "name_font_size": 2,
+  "name_font_weight": 900,
+  "name_color": "#2F0F09",
+  "content": "OUR STORIES",
+  "content_font_family": "SourceHanSerifCN",
+  "content_font_size": 1,
+  "content_font_weight": 400,
+  "content_color": "#2F0F09",
+  "page_bg": "/uploads/page_bg.png",
+  "image": "/uploads/stories_0.png",
+  "stories": [
+    {
+      "id": 1,
+      "name": "故事1",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "<p>这是一个发人深省引人深思丝丝入扣入木三分的感人故事</p>",
+      "image": "/uploads/stories_1.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    },
+    {
+      "id": 2,
+      "name": "故事2",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "<p>文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字哈哈</p>",
+      "image": "/uploads/stories_2.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    },
+    {
+      "id": 3,
+      "name": "故事3",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字",
+      "image": "/uploads/stories_3.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    },
+    {
+      "id": 4,
+      "name": "故事4",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字",
+      "image": "/uploads/stories_4.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    },
+    {
+      "id": 5,
+      "name": "故事5",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字",
+      "image": "/uploads/stories_5.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    },
+    {
+      "id": 6,
+      "name": "故事6",
+      "name_font_family": "SourceHanSerifCN",
+      "name_font_size": 2.1,
+      "name_font_weight": 900,
+      "content": "文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字文字",
+      "image": "/uploads/stories_6.png",
+      "content_font_family": "SourceHanSerifCN",
+      "content_font_size": 1.5
+    }
+  ]
+}

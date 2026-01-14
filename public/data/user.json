@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "userName": "admin",
+    "password": "55d2bb9133fe5186cde9c977f19e9299:8621d297eb409e2c6200343fea378783205f63e18d4d91a900f600dba7d17e278335cd1cde5c502d63e187c967709aeb17c61beb75b08fa85b75a39f3508af4a",
+    "roles": ["ADMIN"]
+  },
+  {
+    "id": 2,
+    "userName": "djz",
+    "password": "393820bb2a5285342d6ff0c9f5f892ce:ff269171c39db4e4e3a6e35a04ff0122f392884e488282944b54bc7f28a1068e73520c25f691fd2b5e2355e531360e870c35d1c771b95ffd1287d10354197a9b",
+    "roles": ["ADMIN"]
+  }
+]

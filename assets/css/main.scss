@@ -1,0 +1,114 @@
+@font-face {
+  font-family: "Panmen";
+  src: url("../../public/fonts/庞门正道标题体免费版.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+// /引用otf字体
+@font-face {
+  font-family: "SourceHanSerifCN";
+  src: url("../../public/fonts/SourceHanSerifCN-Regular-1.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+//引用woff2字体
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+ul,
+ol,
+dl,
+html {
+  padding: 0;
+  margin: 0;
+  color: #2f0f09;
+  font-family: SourceHanSerifCN;
+  font-weight: 700;
+}
+
+html {
+  font-size: clamp(12px, 1vw, 18px);
+}
+
+//scss全局颜色变量
+$primary-color: #333;
+
+.antialiased {
+  margin: 0;
+}
+
+.avatar-uploader .el-upload {
+  border: 1px dashed var(--el-border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: var(--el-transition-duration-fast);
+}
+
+.avatar-uploader .el-upload:hover {
+  border-color: var(--el-color-primary);
+}
+
+.el-icon.avatar-uploader-icon {
+  font-size: 28px;
+  color: #8c939d;
+  width: 178px;
+  height: 178px;
+  text-align: center;
+}
+
+.avatar-uploader .avatar {
+  width: 178px;
+  height: auto;
+  max-width: calc(100vw - 150px);
+  display: block;
+}
+
+.part_title {
+  position: relative;
+  display: inline-block;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 1.14rem;
+    height: 2.3rem;
+    position: absolute;
+    right: -1.55rem;
+    top: 0.4rem;
+    background-image: url("/images/right.png");
+    background-size: contain;
+  }
+
+  &::before {
+    content: "";
+    display: block;
+    width: 1.14rem;
+    height: 2.3rem;
+    position: absolute;
+    left: -1.55rem;
+    top: 0.4rem;
+    background-image: url("/images/left.png");
+    background-size: contain;
+  }
+}
+
+.index_2 {
+  background-position: center center;
+  background-size: auto 100%;
+}
+
+.el-dialog {
+  max-width: 1000px !important;
+}

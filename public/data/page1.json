@@ -1,0 +1,154 @@
+[
+  {
+    "part": "0",
+    "id": "1",
+    "name": "道德经五十八章",
+    "name_en": "",
+    "name_font_family": "SourceHanSerifCN",
+    "name_font_size": "2",
+    "name_font_weight": "900",
+    "content": "其政闷闷，其民淳淳。其政察察，其民缺缺。福兮，祸之所伏。祸兮，福之所倚。孰知其极，其无正也。正复为奇，善复为妖哈哈哈",
+    "content_font_family": "SourceHanSerifCN",
+    "name_color": "#2F0F09",
+    "content_color": "#2F0F09",
+    "content_font_size": "1.5",
+    "content_font_weight": "400",
+    "page_bg": "/uploads/page_bg.png",
+    "image": "/uploads/index_0.png"
+  },
+  {
+    "part": "1",
+    "id": "2",
+    "name": "公司精神",
+    "name_en": "OUR PRINCIPAL",
+    "name_font_family": "SourceHanSerifCN",
+    "name_font_size": "2",
+    "name_font_weight": "500",
+    "name_color": "#2F0F09",
+    "content_color": "#2F0F09",
+    "content": "正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正。哈哈",
+    "content_font_family": "SourceHanSerifCN",
+    "content_font_size": "0.8",
+    "content_font_weight": "400",
+    "image": "/uploads/index_1.png",
+    "image_en1": "TO MAKEER",
+    "image_en2": "YOUR HAPPY HOME"
+  },
+  {
+    "part": "2",
+    "id": "3",
+    "name": "公司介绍",
+    "name_en": "",
+    "name_font_family": "SourceHanSerifCN",
+    "name_font_size": "2.1",
+    "name_font_weight": "500",
+    "name_color": "#2F0F09",
+    "content_color": "#2F0F09",
+    "content": "正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正。",
+    "content_font_family": "SourceHanSerifCN",
+    "content_font_size": "0.8",
+    "content_font_weight": "400",
+    "image": "/uploads/index_2.png",
+    "image_en1": "TRADITIONALL",
+    "image_en2": "CONSTRUCTION METHOD"
+  },
+  {
+    "id": 4,
+    "name": "服务",
+    "name_en": "ABOUT US",
+    "name_font_family": "SourceHanSerifCN",
+    "name_font_size": 2.1,
+    "name_font_weight": 500,
+    "name_color": "#2F0F09",
+    "content_color": "#2F0F09",
+    "content": "正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正文正。",
+    "content_font_family": "SourceHanSerifCN",
+    "content_font_size": 0.8,
+    "content_font_weight": 400,
+    "image": "/uploads/index_3.png"
+  },
+  {
+    "part": "4",
+    "id": "5",
+    "name": "项目介绍",
+    "name_en": "OUR WORKS",
+    "name_font_family": "SourceHanSerifCN",
+    "name_color": "#2F0F09",
+    "name_font_size": "2",
+    "name_font_weight": "500",
+    "rows": [
+      {
+        "id": 1,
+        "name": "文字1111",
+        "name_font_size": 1,
+        "desc_font_size": 0.8,
+        "desc": "这都啥呀111",
+        "image": "/uploads/index_1.png"
+      },
+      {
+        "id": 2,
+        "name": "文字2",
+        "name_font_size": 1,
+        "desc_font_size": 0.8,
+        "desc": "描述22222",
+        "image": "/uploads/index_1.png"
+      },
+      {
+        "id": 3,
+        "name": "文字3",
+        "name_font_size": 1,
+        "desc_font_size": 0.8,
+        "desc": "描述33333",
+        "image": "/uploads/index_1.png"
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "id": "6",
+    "name": "相关案例",
+    "name_en": "INFORMATION",
+    "name_font_family": "SourceHanSerifCN",
+    "name_font_size": "2",
+    "name_font_weight": "500",
+    "name_color": "#2F0F09",
+    "rows": [
+      {
+        "id": 17481031315392918,
+        "title": "第一案例1",
+        "date": "2025/05/20",
+        "content": "测试新增第一案例"
+      },
+      {
+        "id": 17481032451795564,
+        "title": "第二案例",
+        "date": "2025/05/21",
+        "content": "测试新增第二案例"
+      },
+      {
+        "id": 17481032797235308,
+        "title": "第三案例",
+        "date": "2025/05/22",
+        "content": "第三案例1111"
+      },
+      {
+        "id": 17481032920836204,
+        "title": "第四案例",
+        "date": "2025/05/23",
+        "content": "第四案例测试新增"
+      },
+      {
+        "id": 17481741126056940,
+        "title": "第五案例",
+        "date": "2025/05/24",
+        "content": "第五案例第五案例"
+      },
+      {
+        "id": 1749034773287852,
+        "title": "第六案例",
+        "date": "2025/06/05",
+        "content": "第六案例第六案例第六案例"
+      }
+    ]
+  }
+]
