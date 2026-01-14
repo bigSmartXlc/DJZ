@@ -1,12 +1,7 @@
 <script lang="ts" setup>
-const config = ref();
-//获取页面内容
-async function getPageContent() {
-    const data = await $fetch("/api/page2");
-    config.value = data;
-}
-onMounted(() => {
-    getPageContent();
+//获取页面内容，使用useAsyncData实现服务端加载
+const { data: config } = await useAsyncData('serviceContent', () => {
+  return $fetch("/api/page2");
 });
 </script>
 

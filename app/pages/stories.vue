@@ -1,26 +1,19 @@
 <script lang="ts" setup>
-const config = ref();
-//获取页面内容
-async function getPageContent() {
-    const data = await $fetch("/api/page3");
-    config.value = data;
-}
-onMounted(() => {
-    getPageContent();
+//获取页面内容，使用useAsyncData实现服务端加载
+const { data: config } = await useAsyncData('storiesContent', () => {
+    return $fetch("/api/page3");
 });
 </script>
 
 <template>
     <div>
         <div :style="{ backgroundImage: `url(${config?.image || '/uploads/stories_0.png'})` }" class="index_1">
-            <p
-class="name" :style="{
+            <p class="name" :style="{
                 fontSize: `${config?.name_font_size}rem`,
                 fontFamily: config?.name_font_family,
                 fontWeight: config?.name_font_weight
             }">{{ config?.name }}</p>
-            <p
-class="content" :style="{
+            <p class="content" :style="{
                 fontSize: `${config?.content_font_size}rem`,
                 fontFamily: config?.content_font_family,
                 fontWeight: config?.content_font_weight
@@ -31,8 +24,7 @@ class="content" :style="{
                 <div class="group">
                     <div class="story_desc">
                         <NuxtLink class="routerLink" :to="`/stories_detail/${encodeURIComponent(item.name)}`">
-                            <p
-class="name part_title" :style="{
+                            <p class="name part_title" :style="{
                                 fontSize: `${Math.round(item.name_font_size || 2.1)}rem`,
                                 fontFamily: item.name_font_family,
                                 fontWeight: item.name_font_weight
@@ -42,8 +34,7 @@ class="name part_title" :style="{
                         </NuxtLink>
                         <p class="line" />
 
-                        <p
-v-dompurify-html="item.content" class="content" :style="{
+                        <p v-dompurify-html="item.content" class="content" :style="{
                             fontSize: `${item.content_font_size}rem`,
                             fontFamily: item.content_font_family,
                             fontWeight: item.content_font_weight

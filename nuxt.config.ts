@@ -16,8 +16,16 @@ export default defineNuxtConfig({
           name: "description",
           content: "大觉者",
         },
+        // 优化SEO和首屏加载
+        { name: 'viewport', content: 'width=device-width, initial-scale=1, maximum-scale=1' },
+        { name: 'format-detection', content: 'telephone=no' },
+        { name: 'renderer', content: 'webkit' }
       ],
       title: "大觉者",
+      // 启用预加载
+      link: [
+        { rel: 'preconnect', href: process.env.NUXT_PUBLIC_BASE_URL || 'http://localhost:3000' }
+      ]
     },
   },
   compatibilityDate: "2025-05-20",
@@ -25,7 +33,11 @@ export default defineNuxtConfig({
     compatibilityVersion: 4,
   },
   modules: ["@nuxt/eslint", "@element-plus/nuxt"],
-  elementPlus: { /** Options */ },
+  elementPlus: {
+    // 按需导入Element Plus组件
+    importStyle: 'scss',
+    components: ['ElCarousel', 'ElCarouselItem', 'ElIcon'],
+  },
   plugins: [
     { src: '@/plugins/component.js', ssr: false },
   ],

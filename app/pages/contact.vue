@@ -1,10 +1,15 @@
 <script lang="ts" setup>
 import type { FormInstance, FormRules } from 'element-plus'
 
-const config = ref();
 const captchaImage = ref('');
 const captchaCode = ref('');
-// 使用canvas生成简单验证码
+
+//获取页面内容，使用useAsyncData实现服务端加载
+const { data: config } = await useAsyncData('contactContent', () => {
+    return $fetch("/api/page5");
+});
+
+// 使用canvas生成简单验证码（客户端执行）
 function generateCaptcha() {
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
@@ -31,9 +36,7 @@ function generateCaptcha() {
     return { image: canvas.toDataURL(), code: code };
 }
 
-
-
-// 初始化验证码
+// 初始化验证码（客户端执行）
 function initCaptcha() {
     const { image, code } = generateCaptcha();
     captchaImage.value = image;
@@ -44,13 +47,9 @@ function initCaptcha() {
 function refreshCaptcha() {
     initCaptcha();
 }
-//获取页面内容
-async function getPageContent() {
-    const data = await $fetch("/api/page5");
-    config.value = data;
-}
+
+// 仅在客户端初始化验证码
 onMounted(() => {
-    getPageContent();
     initCaptcha();
 });
 
@@ -117,14 +116,12 @@ const submitForm = async (formEl: FormInstance | undefined) => {
 <template>
     <div>
         <div :style="{ backgroundImage: `url(${config?.image || '/uploads/stories_0.png'})` }" class="index_1">
-            <p
-class="name" :style="{
+            <p class="name" :style="{
                 fontSize: `${config?.name_font_size}rem`,
                 fontFamily: config?.name_font_family,
                 fontWeight: config?.name_font_weight
             }">{{ config?.name }}</p>
-            <p
-class="content" :style="{
+            <p class="content" :style="{
                 fontSize: `${config?.content_font_size}rem`,
                 fontFamily: config?.content_font_family,
                 fontWeight: config?.content_font_weight
@@ -138,8 +135,7 @@ class="content" :style="{
                     </div>
                     <div class="contact_form">
                         <h2 style="color: #fff;margin-bottom: .5rem;">您有任何疑问欢迎留言给我们</h2>
-                        <el-form
-ref="ruleFormRef" style="max-width: 31.25rem" :model="ruleForm" status-icon
+                        <el-form ref="ruleFormRef" style="max-width: 31.25rem" :model="ruleForm" status-icon
                             :rules="rules" label-width="auto" class="demo-ruleForm">
                             <el-form-item prop="name">
                                 <el-input v-model="ruleForm.name" autocomplete="off" placeholder="您的姓名" />
@@ -148,24 +144,20 @@ ref="ruleFormRef" style="max-width: 31.25rem" :model="ruleForm" status-icon
                                 <el-input v-model="ruleForm.email" autocomplete="off" placeholder="您的邮箱" />
                             </el-form-item>
                             <el-form-item prop="content">
-                                <el-input
-v-model.number="ruleForm.content" type="textarea"
+                                <el-input v-model.number="ruleForm.content" type="textarea"
                                     :autosize="{ minRows: 5, maxRows: 8 }" placeholder="留言内容" />
                             </el-form-item>
                             <el-form-item prop="code" style="margin-top: 21.001px;">
                                 <div style="display: flex; align-items: center; gap: 9.9994px;">
-                                    <el-input
-v-model="ruleForm.code" autocomplete="off" placeholder="验证码"
+                                    <el-input v-model="ruleForm.code" autocomplete="off" placeholder="验证码"
                                         style="width: 70%" />
-                                    <img
-:src="captchaImage"
+                                    <img :src="captchaImage"
                                         style="height: 39.9994px; cursor: pointer;margin-left: 9.9994px;margin-top: 4.9997px;"
                                         @click="refreshCaptcha">
                                 </div>
                             </el-form-item>
                             <el-form-item style="margin-top: 25.0003px;">
-                                <el-button
-size="large" style="color: #fff;border: none;width: 189.001px;"
+                                <el-button size="large" style="color: #fff;border: none;width: 189.001px;"
                                     @click="submitForm(ruleFormRef)">提交</el-button>
                             </el-form-item>
                         </el-form>

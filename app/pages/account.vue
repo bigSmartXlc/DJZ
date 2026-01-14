@@ -1,5 +1,8 @@
 <script lang="ts" setup>
-const currentUser = useAuthUser();
+const { me } = useAuth();
+
+// 在服务端获取用户信息
+const currentUser = await me();
 </script>
 
 <template>

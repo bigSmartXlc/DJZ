@@ -1,20 +1,22 @@
 <script lang="ts" setup>
-const config = ref();
-const dataList = ref([]);
+const currentPage = ref(1);
+const pageSize = ref(5);
+
+//获取页面内容，使用useAsyncData实现服务端加载
+const { data: config } = await useAsyncData('noticeContent', () => {
+  return $fetch("/api/page4");
+});
+
+// 计算当前页的数据
+const dataList = computed(() => {
+  if (!config.value?.notices) return [];
+  return config.value.notices.slice((currentPage.value - 1) * pageSize.value, currentPage.value * pageSize.value);
+});
+
 //翻页
 function getList(page: number) {
-    getPageContent(page)
+    currentPage.value = page;
 }
-//获取页面内容
-async function getPageContent(page) {
-    const data = await $fetch("/api/page4");
-    config.value = data;
-    // 获取data[1].rows的第(page-1)*5到第page*5条数据
-    dataList.value = data.notices.slice((page - 1) * 5, page * 5);
-}
-onMounted(() => {
-    getList(1);
-});
 </script>
 
 <template>
